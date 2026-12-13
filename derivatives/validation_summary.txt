@@ -1,0 +1,14 @@
+--- Validation Summary ---
+Total issues: 3491
+By severity:
+  ERROR: 1116
+  WARNING: 2223
+  INFO: 152
+By validator:
+  nwbinspector: 2223
+  pynwb: 1116
+  dandi: 152
+By standard:
+  N/A: 2223
+  NWB: 1116
+  DANDI-LAYOUT: 152
